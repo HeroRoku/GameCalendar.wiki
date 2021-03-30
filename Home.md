@@ -12,7 +12,7 @@ Schema of the PostgresQL database
 
 # [Frontend Routes](./Frontend-Routes)
   * `/` - Home
-  * `:id' - Game Page
+  * `:id` - Game Page
   * `users/:id` - User's Profile Page
 
 # [README](./README)
