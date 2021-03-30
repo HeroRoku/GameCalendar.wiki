@@ -8,7 +8,11 @@ A calendar-based application focused on new game release dates.
   * Wishlists
 
 # [Database Schema](./Database-Schema)
-Schema of the PostgresQL database
+  * Users
+  * Games
+  * Platforms
+  * Comments
+  * Wishlists
 
 # [Frontend Routes](./Frontend-Routes)
   * `/` - Home
